@@ -21,3 +21,13 @@ Requerimientos:
 3- Abre SysUpdater (Si se queda bloqueado mientras carga la app regresa al hbmenu o apaga la consola) (Necesita varios intentos)
 
 4- Pulsa Y para downgrade
+
+5- No pulses nada ten mucho cuidado
+
+6- Cuando temine te pedira pulsar el boton START
+
+7- Espera a que se reinicie la consola (si pasan 3 minutos y la consola no reinicia, apaga la consola con boton Power)
+
+7.1 - Si tuviste que apagar la consola enciende la consola sin la SD dentro. Vuelve a meter la SD y cambia de Tema
+
+Si tienes dudas de si arriesgarte o no : https://gbatemp.net/threads/03ds-users-report-results-downgrading-with-svchax.418009/
