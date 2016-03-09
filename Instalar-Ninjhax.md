@@ -26,11 +26,11 @@ Pasos 3DS:
 
 6- Depende de tu version escanea tu QR 
 
-## Entra en la pagina de ninjhax 
+## Entra en la pagina de [Ninjhax ](smealum.github.io/ninjhax2)
 ![](http://i.imgur.com/B2F3Vxl.jpg)
-## Baja hasta QR Code
+## Baja hasta Get Ninjhax
 ![](http://i.imgur.com/rVKzcvH.jpg)
 ## Selecciona tu version 
 ![](http://i.imgur.com/e7PBk5m.jpg)
-## Dale a Submit QR Code y escanea ese QR
+## Dale a Update QR Code y escanea ese QR
 ![](http://i.imgur.com/jGb42MY.jpg)
