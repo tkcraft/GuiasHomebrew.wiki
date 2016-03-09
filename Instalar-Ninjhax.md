@@ -26,7 +26,7 @@ Pasos 3DS:
 
 6- Depende de tu version escanea tu QR 
 
-## Entra en la pagina de [Ninjhax ](smealum.github.io/ninjhax2)
+## Entra en la pagina de [Ninjhax ](http://www.smealum.github.io/ninjhax2)
 ![](http://i.imgur.com/B2F3Vxl.jpg)
 ## Baja hasta Get Ninjhax
 ![](http://i.imgur.com/rVKzcvH.jpg)
