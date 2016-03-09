@@ -18,9 +18,9 @@ Requerimientos:
 
 2- Borra cualquier carpeta llamada updates
 
-3- extrae tu firmware en la raiz de la SD
+3- Extrae tu firmware en la raiz de la SD
 
-4- extrae sysupdater en la raiz (Para que entre directamente en SysUpdater entra en SD:/3ds/SysUpdater y copia Sysupdater.3dsx a la raiz , en la raiz cambiale el nombre a boot.3dsx)
+4- Extrae sysupdater en la raiz (Para que entre directamente en SysUpdater entra en SD:/3ds/SysUpdater y copia Sysupdater.3dsx a la raiz , en la raiz cambiale el nombre a boot.3dsx)
 
 
 **Pasos 3DS:**
