@@ -21,3 +21,16 @@ Pasos 3DS:
 3- Dale a crear
 
 4- QR
+
+5- Escanear QR
+
+6- Depende de tu version escanea tu QR 
+
+## Entra en la pagina de ninjhax 
+![](http://i.imgur.com/B2F3Vxl.jpg)
+## Baja hasta QR Code
+![](http://i.imgur.com/rVKzcvH.jpg)
+## Selecciona tu version 
+![](http://i.imgur.com/e7PBk5m.jpg)
+## Dale a Submit QR Code y escanea ese QR
+![](http://i.imgur.com/jGb42MY.jpg)
