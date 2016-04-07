@@ -4,9 +4,9 @@
 
 Requerimientos:
 
-1- Tener un exploit previamente instalado (Browserhax, Homemenuhax, Oothax, Ninjhax)
+1- Tener un exploit previamente instalado (Browserhax, Homemenuhax, Oothax, Ninjhax...)
 
-2- El [Sysupdater](https://transfer.sh/BrBxf/sysupdater-10-4.zip)
+2- El [Sysupdater](http://larbob.com/build/sysupdater/working/sysupdater-10-7-3152016442.zip)
 
 3- Los archivos de actualizacion [EUR](https://mega.co.nz/#%21wJgnRbqD%21AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU) - [USA](https://mega.co.nz/#%21hBhBUbiQ%21-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) - [JPN](https://mega.co.nz/#%21MJgU2KoZ%21sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24) (elige tu region)
 
@@ -18,10 +18,9 @@ Requerimientos:
 
 2- Borra cualquier carpeta llamada updates
 
-3- Extrae tu firmware en la raiz de la SD
+3- Extrae los archivos de tu región en la raiz de la SD
 
 4- Extrae sysupdater en la raiz (Para que entre directamente en SysUpdater entra en SD:/3ds/SysUpdater y copia Sysupdater.3dsx a la raiz , en la raiz cambiale el nombre a boot.3dsx)
-
 
 **Pasos 3DS:**
 
@@ -35,7 +34,7 @@ Requerimientos:
 
 5- No pulses nada ten mucho cuidado
 
-6- Cuando temine te pedira pulsar el boton START
+6- Cuando termine te pedirá pulsar el botón START
 
 7- Espera a que se reinicie la consola (si pasan 3 minutos y la consola no reinicia, apaga la consola con boton Power)
 
